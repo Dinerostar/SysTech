@@ -6,6 +6,8 @@ A lightweight macOS menu bar app that shows live system stats: CPU load, CPU and
 
 [Visit the SysTech website](https://dinerostar.github.io/SysTech/) to try the interactive demo. The site follows your browser’s preferred language and remembers your selection. It’s available in [English](https://dinerostar.github.io/SysTech/en.html), [Slovenian](https://dinerostar.github.io/SysTech/index.html?lang=sl), [German](https://dinerostar.github.io/SysTech/de.html), [Spanish](https://dinerostar.github.io/SysTech/es.html), [Italian](https://dinerostar.github.io/SysTech/it.html), [French](https://dinerostar.github.io/SysTech/fr.html), and [Croatian](https://dinerostar.github.io/SysTech/hr.html).
 
+[Explore more SmartKlik apps](https://info.smartklik.si/).
+
 You choose which stats appear in the menu bar with a switch on each metric. Click the menu bar item to open a panel with details and history graphs for everything.
 
 ## Features

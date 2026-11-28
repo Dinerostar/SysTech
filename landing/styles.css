@@ -26,6 +26,19 @@ p, h1, h2, h3, figure { margin: 0; }
 nav { gap: clamp(16px, 3vw, 42px); font-size: 14px; font-weight: 600; }
 nav a, .site-footer a { text-decoration: none; }
 nav a:hover, .site-footer a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.nav-apps {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  min-height: 36px;
+  padding-inline: 10px;
+  border-radius: 8px;
+  background: #e9f3e4;
+  color: #213d2d;
+  white-space: nowrap;
+}
+.nav-apps:hover { background: #dcebd7; }
+.nav-utilities { display: flex; align-items: center; gap: inherit; }
 .nav-source { padding: 9px 14px; border: 1px solid #cfd7cc; border-radius: 8px; }
 .nav-source span, .site-footer span { margin-left: 5px; }
 .language-picker { position: relative; }
@@ -235,7 +248,8 @@ code, kbd { color: var(--ink); }
 }
 @media (max-width: 740px) {
   .wrap { width: calc(100% - 28px); }
-  .site-header { min-height: 65px; padding-inline: 2px; }
+  .site-header { min-height: 65px; flex-wrap: wrap; gap: 7px; padding: 10px 2px; }
+  nav { width: 100%; flex-wrap: wrap; justify-content: space-between; }
   .hero { grid-template-columns: minmax(0, 1fr); padding: 35px 23px 29px; gap: 32px; border-radius: 16px; }
   .hero::before { background: linear-gradient(180deg, #0b1912d9, #11271b87 59%, #11251a32), url("assets/alps.jpg") 65% center / cover no-repeat; }
   h1 { font-size: clamp(55px, 17vw, 94px); margin-block: 20px; }
@@ -254,8 +268,6 @@ code, kbd { color: var(--ink); }
   .menu-preview { gap: 3px 8px; padding-inline: 7px; }
 }
 @media (max-width: 510px) {
-  .site-header { flex-wrap: wrap; gap: 7px; padding-block: 10px; }
-  nav { width: 100%; justify-content: space-between; }
   .footer-links, .footer-apps { width: 100%; }
 }
 @media (max-width: 360px) {

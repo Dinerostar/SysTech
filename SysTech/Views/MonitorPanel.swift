@@ -427,10 +427,14 @@ struct SettingsPanel: View {
             .pickerStyle(.menu)
 
             Toggle(language.localized("Launch at login"), isOn: $settings.launchAtLogin)
+
+            Link(destination: URL(string: "https://info.smartklik.si/")!) {
+                Label(language.localized("Other Apps"), systemImage: "arrow.up.right")
+            }
         }
         .pickerStyle(.segmented)
         .formStyle(.grouped)
         .scrollDisabled(true)
-        .frame(height: 280)
+        .frame(height: 320)
     }
 }

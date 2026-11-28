@@ -2,7 +2,7 @@
 
 A lightweight macOS menu bar app that shows live system stats: CPU load, CPU and GPU temperature, memory, GPU usage, network speed, disk space, battery and fan speed.
 
-[Download SysTech 1.0 for macOS](https://github.com/Dinerostar/SysTech/releases/download/v1.0/SysTech-1.0.dmg). Open the DMG and drag SysTech to Applications.
+[Download SysTech 1.1 for macOS](https://github.com/Dinerostar/SysTech/releases/download/v1.1/SysTech-1.1.dmg). Open the DMG and drag SysTech to Applications.
 
 [Visit the SysTech website](https://dinerostar.github.io/SysTech/) to try the interactive demo. The site follows your browser’s preferred language and remembers your selection. It’s available in [English](https://dinerostar.github.io/SysTech/en.html), [Slovenian](https://dinerostar.github.io/SysTech/index.html?lang=sl), [German](https://dinerostar.github.io/SysTech/de.html), [Spanish](https://dinerostar.github.io/SysTech/es.html), [Italian](https://dinerostar.github.io/SysTech/it.html), [French](https://dinerostar.github.io/SysTech/fr.html), and [Croatian](https://dinerostar.github.io/SysTech/hr.html).
 

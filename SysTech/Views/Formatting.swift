@@ -61,11 +61,11 @@ enum Format {
         "\(minutes / 60):\(String(format: "%02d", minutes % 60))"
     }
 
-    static func uptime(_ seconds: TimeInterval) -> String {
+    static func uptime(_ seconds: TimeInterval, language: AppLanguage) -> String {
         let minutes = Int(seconds) / 60
         let days = minutes / 1440
         let hours = (minutes % 1440) / 60
-        if days > 0 { return "\(days)d \(hours)h" }
-        return "\(hours)h \(minutes % 60)m"
+        if days > 0 { return language.localized(.init("\(days)d \(hours)h", comment: "Compact uptime in days and hours.")) }
+        return language.localized(.init("\(hours)h \(minutes % 60)m", comment: "Compact uptime in hours and minutes."))
     }
 }

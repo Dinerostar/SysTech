@@ -29,12 +29,13 @@ struct MenuBarLabel: View {
             Image(systemName: "gauge.with.dots.needle.50percent")
         } else if let image = render(items) {
             Image(nsImage: image)
-                .accessibilityLabel(items.map { "\($0.metric.title) \($0.lines.joined(separator: " "))" }.joined(separator: ", "))
+                .accessibilityLabel(items.map { "\($0.metric.title(in: settings.language)) \($0.lines.joined(separator: " "))" }.joined(separator: ", "))
         }
     }
 
     private func render(_ items: [MenuBarItem]) -> NSImage? {
-        let renderer = ImageRenderer(content: MenuBarStrip(items: items, style: settings.menuBarStyle))
+        let strip = MenuBarStrip(items: items, style: settings.menuBarStyle, language: settings.language)
+        let renderer = ImageRenderer(content: strip)
         renderer.scale = NSScreen.main?.backingScaleFactor ?? 2
         guard let image = renderer.nsImage else { return nil }
         image.isTemplate = true
@@ -103,6 +104,7 @@ struct MenuBarLabel: View {
 struct MenuBarStrip: View {
     let items: [MenuBarItem]
     let style: MenuBarStyle
+    let language: AppLanguage
 
     var body: some View {
         HStack(spacing: 8) {
@@ -131,7 +133,7 @@ struct MenuBarStrip: View {
                 values(for: item, size: 9)
             } else {
                 VStack(alignment: .leading, spacing: -1) {
-                    Text(item.metric.shortLabel)
+                    Text(item.metric.shortLabel(in: language))
                         .font(.system(size: 7.5, weight: .bold))
                     values(for: item, size: 11)
                 }

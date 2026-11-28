@@ -2,7 +2,11 @@
 
 A lightweight macOS menu bar app that shows live system stats: CPU load, CPU and GPU temperature, memory, GPU usage, network speed, disk space, battery and fan speed.
 
+[Download SysTech 1.0 for macOS](https://github.com/Dinerostar/SysTech/releases/download/v1.0/SysTech-1.0.dmg). Open the DMG and drag SysTech to Applications.
+
 You choose which stats appear in the menu bar with a switch on each metric. Click the menu bar item to open a panel with details and history graphs for everything.
+
+The [landing page](landing/index.html) uses your browser’s preferred language on the first visit and remembers the language you pick from the menu. The interactive demo is available in [English](landing/en.html), [Slovenian](landing/index.html?lang=sl), [German](landing/de.html), [Spanish](landing/es.html), [Italian](landing/it.html), [French](landing/fr.html), and [Croatian](landing/hr.html).
 
 ## Features
 
@@ -25,9 +29,12 @@ Metrics your Mac doesn't have, such as fans on a MacBook Air or a battery on a d
 - Refresh interval: 1, 2 or 5 seconds
 - Menu bar style: **Icons** (SF Symbol + value) or **Labels** (small caption above the value)
 - Temperature unit: °C or °F
+- Language: follow macOS or choose an app language
 - Launch at login
 
 By default the menu bar shows CPU, CPU temperature and memory.
+
+By default the app follows your preferred language in macOS. Choose another language in Settings to switch immediately and keep that choice after restarting. The app supports English, Slovenian, German, Spanish, Italian, French, and Croatian, with English as the fallback.
 
 ## Requirements
 

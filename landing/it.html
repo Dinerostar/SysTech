@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f6f0">
+  <meta name="description" content="SysTech è un’app open source per macOS che mostra utilizzo della CPU, temperatura, memoria e attività di rete nella barra dei menu.">
+  <title>SysTech — Metriche di sistema in tempo reale per macOS</title>
+  <link rel="alternate" hreflang="sl" href="index.html?lang=sl">
+  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="alternate" hreflang="de" href="de.html">
+  <link rel="alternate" hreflang="es" href="es.html">
+  <link rel="alternate" hreflang="it" href="it.html">
+  <link rel="alternate" hreflang="fr" href="fr.html">
+  <link rel="alternate" hreflang="hr" href="hr.html">
+  <script src="language.js" defer></script>
+  <link rel="icon" href="assets/systech.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="demo.js" defer></script>
+</head>
+<body id="top">
+  <header class="site-header wrap">
+    <a class="brand" href="#top"><img src="assets/systech.png" alt="" width="32" height="32">SysTech</a>
+    <nav aria-label="Menu principale">
+      <a class="nav-feature" href="#features">Funzioni</a>
+      <a class="nav-install" href="#install">Installazione</a>
+      <a class="nav-source" href="https://github.com/Dinerostar/SysTech">GitHub <span aria-hidden="true">↗</span></a>
+      <details class="language-picker">
+        <summary aria-label="Lingua (IT)">IT <span aria-hidden="true">⌄</span></summary>
+        <div class="language-options">
+          <a href="index.html?lang=sl" hreflang="sl" lang="sl">Slovenščina</a>
+          <a href="en.html" hreflang="en" lang="en">English</a>
+          <a href="de.html" hreflang="de" lang="de">Deutsch</a>
+          <a href="es.html" hreflang="es" lang="es">Español</a>
+          <a href="it.html" hreflang="it" lang="it" aria-current="page">Italiano</a>
+          <a href="fr.html" hreflang="fr" lang="fr">Français</a>
+          <a href="hr.html" hreflang="hr" lang="hr">Hrvatski</a>
+        </div>
+      </details>
+    </nav>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="signal"></span>Monitoraggio di sistema per macOS</p>
+        <h1 id="hero-title">Il tuo Mac.<br><em>In diretta.</em></h1>
+        <p class="intro">Controlla l’utilizzo della CPU, la temperatura, la memoria e l’attività di rete dalla barra dei menu.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="https://github.com/Dinerostar/SysTech/releases/download/v1.0/SysTech-1.0.dmg">Scarica SysTech <span aria-hidden="true">↓</span></a>
+          <a class="demo-link" href="#preview">Prova la demo <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="requirements">macOS 15.6 o successivo <span aria-hidden="true">·</span> Open source</p>
+      </div>
+      <figure class="demo" id="preview" aria-describedby="demo-note">
+        <figcaption><span class="signal"></span>Demo interattiva</figcaption>
+        <div class="menu-preview" aria-label="Metriche selezionate nella barra dei menu">
+          <span class="menu-when-empty">SysTech</span>
+          <span data-preview="cpu"><b>CPU</b> 24%</span>
+          <span data-preview="temp"><b>CPU °</b> 48 °C</span>
+          <span data-preview="memory"><b>RAM</b> 62%</span>
+          <span data-preview="network" hidden><b>↓</b> 8,4 MB/s</span>
+        </div>
+        <div class="panel">
+          <header class="panel-header">
+            <div><strong>SysTech</strong><small>Apple M4 · 16 GB · macOS</small></div>
+            <span class="uptime">◷ &nbsp;2 h 38 min</span>
+          </header>
+          <div class="metrics">
+            <div class="metric cpu">
+              <div class="metric-head"><span class="metric-icon" aria-hidden="true">▧</span><strong>CPU</strong><span class="metric-value">24%</span><label class="switch"><input type="checkbox" data-metric="cpu" aria-label="Mostra l’utilizzo della CPU nella barra dei menu" checked><span></span></label></div>
+              <canvas class="chart" data-chart="cpu" height="28" aria-hidden="true"></canvas>
+              <div class="core-bars" aria-hidden="true"><i style="--load:30%"></i><i style="--load:40%"></i><i style="--load:22%"></i><i style="--load:35%"></i><i style="--load:18%"></i><i style="--load:16%"></i><i style="--load:26%"></i><i style="--load:12%"></i><i style="--load:19%"></i><i style="--load:22%"></i></div>
+              <small>Utente 17% · Sistema 7% · 4P + 6E core</small>
+            </div>
+            <div class="metric temp">
+              <div class="metric-head"><span class="metric-icon" aria-hidden="true">♨</span><strong>Temperatura CPU</strong><span class="metric-value">48 °C</span><label class="switch"><input type="checkbox" data-metric="temp" aria-label="Mostra la temperatura della CPU nella barra dei menu" checked><span></span></label></div>
+              <div class="meter" aria-hidden="true"><span style="--amount:46%"></span></div>
+              <small>Sensore più caldo 53 °C</small>
+            </div>
+            <div class="metric memory">
+              <div class="metric-head"><span class="metric-icon" aria-hidden="true">▤</span><strong>Memoria</strong><span class="metric-value">9,9 / 16 GB</span><label class="switch"><input type="checkbox" data-metric="memory" aria-label="Mostra l’utilizzo della memoria nella barra dei menu" checked><span></span></label></div>
+              <div class="meter" aria-hidden="true"><span style="--amount:62%"></span></div>
+              <small>Pressione memoria normale</small>
+            </div>
+            <div class="metric network">
+              <div class="metric-head"><span class="metric-icon" aria-hidden="true">⇅</span><strong>Rete</strong><label class="switch"><input type="checkbox" data-metric="network" aria-label="Mostra l’attività di rete nella barra dei menu"><span></span></label></div>
+              <canvas class="chart" data-chart="network" height="25" aria-hidden="true"></canvas>
+              <small><span class="download-rate">↓ 8,4 MB/s</span><span class="upload-rate">↑ 620 KB/s</span></small>
+            </div>
+          </div>
+          <p class="panel-footer" id="demo-note">Dati di esempio. Usa gli interruttori per scegliere le metriche da mostrare.</p>
+        </div>
+      </figure>
+    </section>
+
+    <section class="features wrap" id="features" aria-labelledby="features-title">
+      <div class="section-heading">
+        <p class="section-label"><span class="signal"></span>Funzioni</p>
+        <h2 id="features-title">Tutte le metriche in un unico posto.</h2>
+      </div>
+      <div class="feature-grid">
+        <article>
+          <div class="feature-icon performance-icon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <h3>Prestazioni e temperatura</h3>
+          <p>Controlla il carico dei singoli core della CPU, l’utilizzo di GPU e memoria e le temperature di CPU e GPU.</p>
+        </article>
+        <article>
+          <div class="feature-icon transfer-icon" aria-hidden="true">⇅</div>
+          <h3>Rete e hardware</h3>
+          <p>Controlla la velocità di rete, lo spazio su disco, lo stato della batteria e la velocità delle ventole quando il Mac fornisce queste misurazioni.</p>
+        </article>
+        <article>
+          <div class="feature-icon customize-icon" aria-hidden="true"><i></i><i></i><i></i></div>
+          <h3>Personalizza la barra dei menu</h3>
+          <p>Scegli le metriche, usa icone o etichette e imposta l’intervallo di aggiornamento. Apri il pannello per vedere dettagli e grafici.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="install wrap" id="install" aria-labelledby="install-title">
+      <div>
+        <p class="section-label"><span class="signal"></span>Installazione</p>
+        <h2 id="install-title">Installa SysTech sul tuo Mac.</h2>
+        <p>SysTech funziona su Mac con chip Apple o processore Intel e macOS 15.6 o successivo. L’app è firmata con Developer ID e autenticata da Apple.</p>
+        <a class="button source-button" href="https://github.com/Dinerostar/SysTech">Apri il repository <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="install-steps">
+        <h3>Installa dal file DMG</h3>
+        <ol>
+          <li>Scarica e apri <code>SysTech-1.0.dmg</code>.</li>
+          <li>Trascina <strong>SysTech</strong> nella cartella <strong>Applicazioni</strong>.</li>
+          <li>Apri SysTech da Applicazioni. La sua icona appare nella barra dei menu.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer wrap">
+    <a class="brand" href="#top"><img src="assets/systech.png" alt="" width="26" height="26">SysTech</a>
+    <a href="https://github.com/Dinerostar/SysTech/blob/main/LICENSE">Licenza MIT <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>

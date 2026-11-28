@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="sl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f6f0">
+  <meta name="description" content="SysTech je odprtokodna aplikacija za macOS, ki prikazuje obremenitev, temperaturo, pomnilnik in omrežje v menijski vrstici.">
+  <title>SysTech — Sistemske meritve za macOS</title>
+  <link rel="alternate" hreflang="sl" href="index.html?lang=sl">
+  <link rel="alternate" hreflang="en" href="en.html">
+  <link rel="alternate" hreflang="de" href="de.html">
+  <link rel="alternate" hreflang="es" href="es.html">
+  <link rel="alternate" hreflang="it" href="it.html">
+  <link rel="alternate" hreflang="fr" href="fr.html">
+  <link rel="alternate" hreflang="hr" href="hr.html">
+  <script src="language.js"></script>
+  <link rel="icon" href="assets/systech.png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="demo.js" defer></script>
+</head>
+<body id="vrh">
+  <header class="site-header wrap">
+    <a class="brand" href="#vrh"><img src="assets/systech.png" alt="" width="32" height="32">SysTech</a>
+    <nav aria-label="Glavna navigacija">
+      <a class="nav-feature" href="#funkcije">Funkcije</a>
+      <a class="nav-install" href="#namestitev">Namestitev</a>
+      <a class="nav-source" href="https://github.com/Dinerostar/SysTech">GitHub <span aria-hidden="true">↗</span></a>
+      <details class="language-picker">
+        <summary aria-label="Jezik (SL)">SL <span aria-hidden="true">⌄</span></summary>
+        <div class="language-options">
+          <a href="index.html?lang=sl" hreflang="sl" lang="sl" aria-current="page">Slovenščina</a>
+          <a href="en.html" hreflang="en" lang="en">English</a>
+          <a href="de.html" hreflang="de" lang="de">Deutsch</a>
+          <a href="es.html" hreflang="es" lang="es">Español</a>
+          <a href="it.html" hreflang="it" lang="it">Italiano</a>
+          <a href="fr.html" hreflang="fr" lang="fr">Français</a>
+          <a href="hr.html" hreflang="hr" lang="hr">Hrvatski</a>
+        </div>
+      </details>
+    </nav>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="signal"></span>Sistemski nadzor za macOS</p>
+        <h1 id="hero-title">Tvoj Mac.<br><em>V živo.</em></h1>
+        <p class="intro">Spremljaj obremenitev procesorja, temperaturo, pomnilnik in omrežje neposredno v menijski vrstici.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="https://github.com/Dinerostar/SysTech/releases/download/v1.0/SysTech-1.0.dmg">Prenesi SysTech <span aria-hidden="true">↓</span></a>
+          <a class="demo-link" href="#predogled">Preizkusi prikaz <span aria-hidden="true">↓</span></a>
+        </div>
+        <p class="requirements">macOS 15.6 ali novejši <span aria-hidden="true">·</span> Odprta koda</p>
+      </div>
+      <figure class="demo" id="predogled" aria-describedby="demo-note">
+        <figcaption><span class="signal"></span>Interaktivni predogled</figcaption>
+        <div class="menu-preview" aria-label="Izbrane meritve v menijski vrstici">
+          <span class="menu-when-empty">SysTech</span>
+          <span data-preview="cpu"><b>CPU</b> 24%</span>
+          <span data-preview="temp"><b>CPU °</b> 48 °C</span>
+          <span data-preview="memory"><b>RAM</b> 62%</span>
+          <span data-preview="network" hidden><b>↓</b> 8,4 MB/s</span>
+        </div>
+        <div class="panel">
+          <header class="panel-header">
+            <div><strong>SysTech</strong><small>Apple M4 · 16 GB · macOS</small></div>
+            <span class="uptime">◷ &nbsp;2 h 38 min</span>
+          </header>
+          <div class="metrics">
+            <div class="metric cpu">
+              <div class="metric-head"><span class="metric-icon" aria-hidden="true">▧</span><strong>Procesor</strong><span class="metric-value">24%</span><label class="switch"><input type="checkbox" data-metric="cpu" aria-label="Prikaži procesor v menijski vrstici" checked><span></span></label></div>
+              <canvas class="chart" data-chart="cpu" height="28" aria-hidden="true"></canvas>
+              <div class="core-bars" aria-hidden="true"><i style="--load:30%"></i><i style="--load:40%"></i><i style="--load:22%"></i><i style="--load:35%"></i><i style="--load:18%"></i><i style="--load:16%"></i><i style="--load:26%"></i><i style="--load:12%"></i><i style="--load:19%"></i><i style="--load:22%"></i></div>
+              <small>Uporabnik 17% · Sistem 7% · 4P + 6E jeder</small>
+            </div>
+            <div class="metric temp">
+              <div class="metric-head"><span class="metric-icon" aria-hidden="true">♨</span><strong>Temperatura CPU</strong><span class="metric-value">48 °C</span><label class="switch"><input type="checkbox" data-metric="temp" aria-label="Prikaži temperaturo procesorja v menijski vrstici" checked><span></span></label></div>
+              <div class="meter" aria-hidden="true"><span style="--amount:46%"></span></div>
+              <small>Najtoplejše tipalo 53 °C</small>
+            </div>
+            <div class="metric memory">
+              <div class="metric-head"><span class="metric-icon" aria-hidden="true">▤</span><strong>Pomnilnik</strong><span class="metric-value">9,9 / 16 GB</span><label class="switch"><input type="checkbox" data-metric="memory" aria-label="Prikaži pomnilnik v menijski vrstici" checked><span></span></label></div>
+              <div class="meter" aria-hidden="true"><span style="--amount:62%"></span></div>
+              <small>Obremenitev normalna</small>
+            </div>
+            <div class="metric network">
+              <div class="metric-head"><span class="metric-icon" aria-hidden="true">⇅</span><strong>Omrežje</strong><label class="switch"><input type="checkbox" data-metric="network" aria-label="Prikaži omrežje v menijski vrstici"><span></span></label></div>
+              <canvas class="chart" data-chart="network" height="25" aria-hidden="true"></canvas>
+              <small><span class="download-rate">↓ 8,4 MB/s</span><span class="upload-rate">↑ 620 KB/s</span></small>
+            </div>
+          </div>
+          <p class="panel-footer" id="demo-note">Vzorčni podatki. S stikali izberi prikazane meritve.</p>
+        </div>
+      </figure>
+    </section>
+
+    <section class="features wrap" id="funkcije" aria-labelledby="features-title">
+      <div class="section-heading">
+        <p class="section-label"><span class="signal"></span>Funkcije</p>
+        <h2 id="features-title">Vse meritve na enem mestu.</h2>
+      </div>
+      <div class="feature-grid">
+        <article>
+          <div class="feature-icon performance-icon" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+          <h3>Zmogljivost in temperatura</h3>
+          <p>Preveri obremenitev procesorskih jeder, uporabo grafike, porabo pomnilnika ter temperaturo CPU in GPU.</p>
+        </article>
+        <article>
+          <div class="feature-icon transfer-icon" aria-hidden="true">⇅</div>
+          <h3>Povezava in strojna oprema</h3>
+          <p>Spremljaj prenos podatkov, prostor na disku, stanje baterije in vrtljaje ventilatorjev, kjer so meritve na voljo.</p>
+        </article>
+        <article>
+          <div class="feature-icon customize-icon" aria-hidden="true"><i></i><i></i><i></i></div>
+          <h3>Menijska vrstica po tvoje</h3>
+          <p>Izberi meritve, ikone ali oznake ter interval osveževanja. Podrobnosti in grafi so oddaljeni en klik.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="install wrap" id="namestitev" aria-labelledby="install-title">
+      <div>
+        <p class="section-label"><span class="signal"></span>Namestitev</p>
+        <h2 id="install-title">SysTech na tvojem Macu.</h2>
+        <p>SysTech deluje na računalnikih Apple Silicon in Intel z macOS 15.6 ali novejšim. Aplikacija je podpisana z Developer ID in overjena pri Applu.</p>
+        <a class="button source-button" href="https://github.com/Dinerostar/SysTech">Odpri repozitorij <span aria-hidden="true">↗</span></a>
+      </div>
+      <div class="install-steps">
+        <h3>Namestitev iz DMG-ja</h3>
+        <ol>
+          <li>Prenesi in odpri datoteko <code>SysTech-1.0.dmg</code>.</li>
+          <li>Povleci <strong>SysTech</strong> v mapo <strong>Applications</strong> (Aplikacije).</li>
+          <li>Odpri SysTech iz mape Aplikacije. Ikona se prikaže v menijski vrstici.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer wrap">
+    <a class="brand" href="#vrh"><img src="assets/systech.png" alt="" width="26" height="26">SysTech</a>
+    <a href="https://github.com/Dinerostar/SysTech/blob/main/LICENSE">Licenca MIT <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>
